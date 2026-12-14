@@ -5,7 +5,7 @@
 Реализована объектно-ориентированная модель университетской информационной системы на языке Java в соответствии с требованиями лабораторной работы.
 
 Система включает:
-- иерархию сотрудников (Employee → AdministrativeEmployee, Dean, ResearchAssociate → Lecturer)
+- иерархию сотрудников (Employee -> AdministrativeEmployee, Dean, ResearchAssociate -> Lecturer)
 - структуру университета (Faculty, Institute)
 - учебные курсы (Course), проекты (Project) и участие в них (Participation)
 - студентов (Student)
