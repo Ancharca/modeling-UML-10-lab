@@ -21,14 +21,14 @@ public class Main {
         fkn.setDean(dean);
 
         // Научные сотрудники
-        ResearchAssociate emp1 = new ResearchAssociate(1234, "Борисов Дмитрий Николаевич",
-                "разработка БПЛА");
-        ResearchAssociate emp2 = new ResearchAssociate(1235, "Максимов Алексей Владимирович",
-                "технологии интернет вещей");
-        ResearchAssociate emp3 = new ResearchAssociate(1236, "Толстобров Александр Павлович",
-                "разработка расширений Moodle");
+        ResearchAssociate toizi1 = new ResearchAssociate(1234, "Александр Анатольевич Сирота",
+                "заведующий кафедрой");
+        ResearchAssociate toizi2 = new ResearchAssociate(1235, "Митрофанова Елена Юрьевна",
+                "старший научный сотрудник");
+        ResearchAssociate toizi3 = new ResearchAssociate(1236, "Отырба Ростислав Русланович",
+                "старший научный сотрудник");
 
-        is.setEmployees(new ResearchAssociate[]{emp1, emp2, emp3});
+        toizi.setEmployees(new ResearchAssociate[]{toizi1, toizi2, toizi3});
 
         // Преподаватель и курс
         Lecturer lecturer = new Lecturer(2001, "Малыхин А. Ю.", "malylkin@cs.vsu.ru", "информационные системы и технологии");
@@ -48,8 +48,8 @@ public class Main {
         }
 
         System.out.println("\n");
-        ResearchAssociate[] isEmployees = is.getEmployees();
-        System.out.println("Сотрудники кафедры " + is.getName() + ":\n");
+        ResearchAssociate[] isEmployees = toizi.getEmployees();
+        System.out.println("Сотрудники кафедры " + toizi.getName() + ":\n");
         for (int i = 0; i < isEmployees.length; i++) {
             System.out.println(isEmployees[i].getName());
         }
